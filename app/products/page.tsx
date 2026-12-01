@@ -1,5 +1,5 @@
 // app/products/page.tsx
-// Products List Page: shows every product in the database.
+// Products page: shows every laptop in the database
 import Link from "next/link";
 
 type Product = {
@@ -11,8 +11,8 @@ type Product = {
 };
 
 export default async function ProductsPage() {
-  // Call our API page to get all products (same as the Listing data guide).
-  // cache: "no-store" means we always get the latest list.
+  // get all products from our API
+  // no-store so the list is always up to date
   const res = await fetch("http://localhost:3000/api/getAll", { cache: "no-store" });
 
   if (!res.ok) {

@@ -1,5 +1,5 @@
 // app/addProduct/page.tsx
-// Add Product Page: a form for adding new products (same idea as the Sending text guide).
+// Add page: form for adding a new laptop
 "use client";
 import { useState } from "react";
 import Link from "next/link";

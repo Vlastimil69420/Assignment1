@@ -6,8 +6,7 @@ const eslintConfig = defineConfig([
   ...nextVitals,
   ...nextTs,
   {
-    // The course guides load data with useEffect(() => { getData(); }, []).
-    // This newer React rule flags that pattern, so it is turned off.
+    // turned off because it flags loading data inside useEffect
     rules: {
       "react-hooks/set-state-in-effect": "off",
     },

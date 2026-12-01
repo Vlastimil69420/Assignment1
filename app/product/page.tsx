@@ -1,7 +1,5 @@
 // app/product/page.tsx
-// Single Product Page: shows one product. Example: /product?id=abc123
-// Same idea as the Deleting products guide: get the data when the page loads,
-// and a button that calls the delete API page.
+// Single product page, e.g. /product?id=abc123
 "use client";
 import { useEffect, useState } from "react";
 import Link from "next/link";

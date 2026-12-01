@@ -1,6 +1,5 @@
 // app/updateProduct/page.tsx
-// Product Page: lets the user update an existing product. Example: /updateProduct?id=abc123
-// Same idea as the Add Product page, but the form starts with the product's current values.
+// Update page: edit an existing laptop, e.g. /updateProduct?id=abc123
 "use client";
 import { useEffect, useState } from "react";
 import Link from "next/link";
