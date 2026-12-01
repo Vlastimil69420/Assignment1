@@ -1,7 +1,6 @@
 // app/api/getProduct/route.ts
 // Returns one product. Example: /api/getProduct?id=abc123
 import { NextRequest, NextResponse } from "next/server";
-import { ClientResponseError } from "pocketbase";
 import { db, authenticate } from "@/lib/database";
 
 export async function GET(request: NextRequest) {
@@ -17,11 +16,7 @@ export async function GET(request: NextRequest) {
     const product = await db.collection("products").getOne(id);
     return NextResponse.json(product, { status: 200 });
   } catch (error) {
-    // PocketBase answers 404 when no product has this id
-    if (error instanceof ClientResponseError && error.status === 404) {
-      return NextResponse.json({ error: "Product not found" }, { status: 404 });
-    }
     console.error(error);
-    return NextResponse.json({ error: "Failed to fetch product" }, { status: 500 });
+    return NextResponse.json({ error: "Product not found" }, { status: 404 });
   }
 }

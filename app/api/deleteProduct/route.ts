@@ -2,7 +2,6 @@
 // Deletes a product. Called with the DELETE method, for example:
 // /api/deleteProduct?id=abc123
 import { NextRequest, NextResponse } from "next/server";
-import { ClientResponseError } from "pocketbase";
 import { db, authenticate } from "@/lib/database";
 
 export async function DELETE(request: NextRequest) {
@@ -18,10 +17,7 @@ export async function DELETE(request: NextRequest) {
     await db.collection("products").delete(id);
     return NextResponse.json({ message: "Product deleted" }, { status: 200 });
   } catch (error) {
-    if (error instanceof ClientResponseError && error.status === 404) {
-      return NextResponse.json({ error: "Product not found" }, { status: 404 });
-    }
     console.error(error);
-    return NextResponse.json({ error: "Failed to delete product" }, { status: 500 });
+    return NextResponse.json({ error: "Product not found" }, { status: 404 });
   }
 }

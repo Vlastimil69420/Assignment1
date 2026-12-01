@@ -26,7 +26,7 @@ export default function RootLayout({
             <span aria-hidden="true">☰</span>
             Products
           </Link>
-          <Link href="/products/add">
+          <Link href="/addProduct">
             <span aria-hidden="true">＋</span>
             Add
           </Link>
