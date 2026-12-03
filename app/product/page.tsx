@@ -45,7 +45,7 @@ export default function ProductPage() {
     setMessage("The laptop was deleted.");
   };
 
-  // Shown while loading, if the product is missing, or after it is deleted
+  // shown while loading, if the product is missing or after it is deleted
   if (!product) {
     return (
       <section className="page">

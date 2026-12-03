@@ -1,5 +1,5 @@
 // app/api/updateProduct/route.ts
-// Updates an existing product. Called with the PUT method, for example:
+// Updates a product (PUT method), e.g.
 // /api/updateProduct?id=abc123&brand=Dell&model=XPS+13&price=1199&description=Small+laptop
 import { NextRequest, NextResponse } from "next/server";
 import { db, authenticate } from "@/lib/database";

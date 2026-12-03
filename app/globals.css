@@ -214,3 +214,11 @@ h1 {
 .card p + p {
   margin-top: 8px;
 }
+
+/* Small grey note at the bottom of a page */
+.note {
+  margin-top: 20px;
+  color: #999;
+  font-size: 12px;
+  text-align: center;
+}

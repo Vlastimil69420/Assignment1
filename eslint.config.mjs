@@ -18,7 +18,7 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
-    // PocketBase files (run by PocketBase itself, not by Next.js)
+    // PocketBase files, not part of the Next.js app
     "pb_data/**",
     "pb_migrations/**",
   ]),

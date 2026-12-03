@@ -1,6 +1,5 @@
 // app/api/deleteProduct/route.ts
-// Deletes a product. Called with the DELETE method, for example:
-// /api/deleteProduct?id=abc123
+// Deletes a product (DELETE method), e.g. /api/deleteProduct?id=abc123
 import { NextRequest, NextResponse } from "next/server";
 import { db, authenticate } from "@/lib/database";
 

@@ -1,6 +1,6 @@
 // lib/validateProduct.ts
-// Checks the values sent from the Add and Update forms before they go into the database.
-// Used by /api/addProduct and /api/updateProduct.
+// Checks the form values before they are saved to the database
+// used by addProduct and updateProduct
 
 export function validateProduct(params: URLSearchParams) {
   const brand = params.get("brand")?.trim() ?? "";

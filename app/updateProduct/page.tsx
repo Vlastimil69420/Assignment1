@@ -15,7 +15,7 @@ export default function UpdateProductPage() {
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
 
-  // When the page loads, get the current values of the product
+  // when the page loads, get the current values of the product
   const getProduct = async () => {
     // read the id from the page address, e.g. /updateProduct?id=abc123
     const productId = new URLSearchParams(window.location.search).get("id");
@@ -37,7 +37,7 @@ export default function UpdateProductPage() {
     getProduct();
   }, []);
 
-  // When the button is pressed, send the new values to the update API page
+  // when the button is pressed, send the new values to the API page
   async function saveData() {
     setMessage("");
     setError("");

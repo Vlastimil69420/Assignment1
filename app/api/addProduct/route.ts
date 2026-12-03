@@ -1,5 +1,5 @@
 // app/api/addProduct/route.ts
-// Adds a new product. Example:
+// Adds a new product, e.g.
 // /api/addProduct?brand=Dell&model=XPS+13&price=1299&description=Small+laptop
 import { NextRequest, NextResponse } from "next/server";
 import { db, authenticate } from "@/lib/database";

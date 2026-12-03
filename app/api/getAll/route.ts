@@ -1,5 +1,5 @@
 // app/api/getAll/route.ts
-// Returns every product in the database as JSON.
+// Returns every product in the database as JSON
 import { NextResponse } from "next/server";
 import { db, authenticate } from "@/lib/database";
 

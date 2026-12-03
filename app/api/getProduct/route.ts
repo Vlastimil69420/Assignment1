@@ -1,5 +1,5 @@
 // app/api/getProduct/route.ts
-// Returns one product. Example: /api/getProduct?id=abc123
+// Returns one product, e.g. /api/getProduct?id=abc123
 import { NextRequest, NextResponse } from "next/server";
 import { db, authenticate } from "@/lib/database";
 

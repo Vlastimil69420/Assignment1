@@ -16,7 +16,7 @@ export default function AddProductPage() {
   const [error, setError] = useState("");
   const [newId, setNewId] = useState("");
 
-  // When the button is pressed, this sends the values to the backend API page.
+  // when the button is pressed, send the values to the API page
   async function saveData() {
     setMessage("");
     setError("");
