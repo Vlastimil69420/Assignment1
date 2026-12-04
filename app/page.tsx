@@ -16,6 +16,7 @@ const homepageText: Record<string, string> = {
   "homepage:howTitle": "How to use it",
   "homepage:howText":
     "Use Products to see every laptop, Add to create a new one, and Admin to see stock statistics.",
+  "homepage:note": "Text loaded from the Redis cache",
 };
 
 // get one piece of text from Redis
@@ -41,6 +42,7 @@ export default async function Home() {
   const welcomeText = await getText("homepage:welcomeText");
   const howTitle = await getText("homepage:howTitle");
   const howText = await getText("homepage:howText");
+  const note = await getText("homepage:note");
 
   console.log("Home page text loaded from Redis");
 
@@ -62,7 +64,7 @@ export default async function Home() {
         <p>{howText}</p>
       </div>
 
-      <p className="note">Text loaded from the Redis cache</p>
+      <p className="note">{note}</p>
     </section>
   );
 }
