@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "b00176858.b-cdn.net",
+        hostname: "tudublinb00176858.b-cdn.net",
       },
     ],
   },

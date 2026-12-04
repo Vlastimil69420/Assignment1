@@ -3,6 +3,10 @@
 "use client";
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
+
+// laptop photos are stored on our Bunny CDN, one per brand
+const cdnBrands = ["Dell", "Lenovo", "Acer"];
 
 type Product = {
   id: string;
@@ -65,6 +69,16 @@ export default function ProductPage() {
       <p className="eyebrow">{product.brand.toUpperCase()}</p>
       <h1>{product.model}</h1>
       <p className="description">€{Number(product.price).toFixed(2)}</p>
+
+      {cdnBrands.includes(product.brand) && (
+        <Image
+          src={`https://tudublinb00176858.b-cdn.net/${product.brand.toLowerCase()}.jpg`}
+          width={600}
+          height={400}
+          alt={`${product.brand} laptop`}
+          className="productImage"
+        />
+      )}
 
       <div className="card">
         <h2>Details</h2>

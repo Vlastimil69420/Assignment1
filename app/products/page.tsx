@@ -1,6 +1,10 @@
 // app/products/page.tsx
 // Products page: shows every laptop in the database
 import Link from "next/link";
+import Image from "next/image";
+
+// laptop photos are stored on our Bunny CDN, one per brand
+const cdnBrands = ["Dell", "Lenovo", "Acer"];
 
 type Product = {
   id: string;
@@ -46,6 +50,15 @@ export default async function ProductsPage() {
 
       {data.map((item) => (
         <Link key={item.id} href={`/product?id=${item.id}`} className="card productCard">
+          {cdnBrands.includes(item.brand) && (
+            <Image
+              src={`https://tudublinb00176858.b-cdn.net/${item.brand.toLowerCase()}.jpg`}
+              width={600}
+              height={400}
+              alt={`${item.brand} laptop`}
+              className="productImage"
+            />
+          )}
           <h2>
             {item.brand} {item.model}
           </h2>
