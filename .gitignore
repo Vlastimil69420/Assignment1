@@ -16,3 +16,7 @@ pb_data/
 
 # System files
 .DS_Store
+
+# Files Next.js creates for AI tools when the dev server starts
+AGENTS.md
+CLAUDE.md
